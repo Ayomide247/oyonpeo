@@ -1,8 +1,8 @@
 import { useState } from "react";
 
+import { Phone, Search } from "lucide-react";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
 import Logo from "../assets/logo/majorDealsLogo.png";
-import { LogInIcon, Phone, Search } from "lucide-react";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

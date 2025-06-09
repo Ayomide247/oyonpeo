@@ -1,19 +1,16 @@
-import { branding, cap, landingPage, worldmap } from "@/assets";
-import HomeSectionCard from "./HomeSectionCard";
+import { banner4, branding, worldmap } from "@/assets";
 import { homeSectionData } from "@/lib/utils";
-import { banner4 } from "@/assets";
 import { motion } from "framer-motion";
-import AboutInnovationCard from "./HomeInnovationCard";
-import { ArrowRightCircle, Fan, LogIn, Plus } from "lucide-react";
-import HomeMissionCard from "./HomeMissionCard";
-import { team1 } from "@/assets";
-import HomeSolutionsCard from "./HomeSolutionsCard";
-import HomeOurProjectCard from "./HomeOurProjectCard";
-import HomeTeamCard from "./HomeTeamCard";
-import HomeGalleryCard from "./HomeGalleryCard";
-import HomeTestimonia from "./HomeTestimonia";
-import HomePartnerCard from "./HomePartnerCard";
 import Footer from "./Footer";
+import HomeGalleryCard from "./HomeGalleryCard";
+import AboutInnovationCard from "./HomeInnovationCard";
+import HomeMissionCard from "./HomeMissionCard";
+import HomeOurProjectCard from "./HomeOurProjectCard";
+import HomePartnerCard from "./HomePartnerCard";
+import HomeSectionCard from "./HomeSectionCard";
+import HomeSolutionsCard from "./HomeSolutionsCard";
+import HomeTeamCard from "./HomeTeamCard";
+import HomeTestimonia from "./HomeTestimonia";
 
 const AboutSections = () => {
   return (

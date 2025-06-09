@@ -2,7 +2,7 @@ import React from "react";
 import { homeMisionData } from "@/lib/utils";
 import { Plus } from "lucide-react";
 
-type Props = {};
+// type Props = {};
 
 const HomeMissionCard: React.FC = () => {
   return (

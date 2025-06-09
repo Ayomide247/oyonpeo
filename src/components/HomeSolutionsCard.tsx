@@ -1,10 +1,9 @@
-import React from "react";
 import { homeSolutionsData } from "@/lib/utils";
 import { LogIn } from "lucide-react";
 
-type Props = {};
+// type Props = {};
 
-const HomeSolutionsCard = (props: Props) => {
+const HomeSolutionsCard = () => {
   return (
     <>
       {homeSolutionsData.map(({ id, title, subtitle, bg }) => (

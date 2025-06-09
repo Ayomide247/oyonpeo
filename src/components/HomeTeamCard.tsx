@@ -1,5 +1,5 @@
-import React, { useEffect, useRef } from "react";
 import { homeTeamData } from "@/lib/utils";
+import { useEffect, useRef } from "react";
 
 const HomeTeamCard = () => {
   const containerRef = useRef<HTMLDivElement>(null);

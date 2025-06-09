@@ -2,12 +2,12 @@ import { homeOurProjectsData } from "@/lib/utils";
 import React from "react";
 import { ArrowRightCircle, Plus } from "lucide-react";
 
-type Props = {};
+// type Props = {};
 
 const HomeOurProjectCard: React.FC = () => {
   return (
     <>
-      {homeOurProjectsData.map(({ id, title, subtitle, Icon, bg }) => (
+      {homeOurProjectsData.map(({ title, subtitle, bg }) => (
         <div
           className="group bg-no-repeat md:bg-left lg:bg-right transition duration-1000 ease-linear mb-24 mx-5"
           style={{
