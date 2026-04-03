@@ -1,19 +1,9 @@
-import {
-  FaFacebookF,
-  FaLinkedinIn,
-  FaSkype,
-  FaTwitter,
-  FaPhoneAlt,
-  FaEnvelope,
-  FaClock,
-  FaMapMarkerAlt,
-} from "react-icons/fa";
-import logo from "../assets/logo/majorDealsLogo.png";
+import { FaFacebookF, FaLinkedinIn, FaSkype, FaTwitter } from "react-icons/fa";
 
 const Footer = () => {
   return (
-    <footer className="bg-white text-[1rem]font-sans pt-12 ">
-      <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+    <footer className="bg-white text-[1rem]font-sans ">
+      {/* <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
         <div className="flex flex-col gap-5">
           <img
             src={logo}
@@ -85,12 +75,12 @@ const Footer = () => {
             </li>
           </ul>
         </div>
-      </div>
+      </div> */}
 
-      <div className="border-t mt-10 pt-4 text-center  text-sm flex flex-col lg:flex-row justify-between max-w-7xl mx-auto px-4">
+      <div className="border-t mt- pt- text-center  text-sm flex flex-col lg:flex-row justify-between max-w-7xl mx-auto px-4">
         <p>
-          © 2025 <span className="font-bold text-primary">Major Deals</span>.
-          All rights reserved.
+          © 2026 <span className="font-bold text-primary">Oyo N Pe O</span>. All
+          rights reserved.
         </p>
         <div className="flex items-center gap-5">
           <h4 className="font-bold ">Connect With Us</h4>

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Typewriter from "typewriter-effect";
-import { PlayCircleIcon } from "lucide-react";
+
 import { titlesData } from "../lib/utils";
 type Slide = {
   id: number;
@@ -64,7 +64,7 @@ const HeroSlider: React.FC = () => {
               >
                 <p className="border-t border-primary px-5 "></p>
                 <h3 className="text-[1.5rem] lg:text-[1.8rem] font-exo text-center">
-                  Welcome to Major Deals
+                  OYO N PE O
                 </h3>
               </motion.div>
               <h1 className="text-[2.2rem] lg:text-[3.75rem] font-exo lg:w-[70%] text-center lg:text-start font-bold ">
@@ -85,7 +85,7 @@ const HeroSlider: React.FC = () => {
               >
                 {slides[currentSlide].subtitle}
               </motion.p>
-              <motion.div
+              {/* <motion.div
                 className="flex flex-row justify-center lg:justify-start w-full items-center gap-5 my-5 "
                 initial={{ opacity: 0, x: -50 }}
                 animate={{ opacity: 1, x: 0 }}
@@ -100,7 +100,7 @@ const HeroSlider: React.FC = () => {
                     How we can help
                   </p>
                 </div>
-              </motion.div>
+              </motion.div> */}
             </div>
           </div>
         </div>

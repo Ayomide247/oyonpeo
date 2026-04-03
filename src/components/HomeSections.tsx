@@ -1,15 +1,15 @@
-import { banner4, branding, worldmap } from "@/assets";
+import { branding, worldmap } from "@/assets";
 import { homeSectionData } from "@/lib/utils";
 import { motion } from "framer-motion";
 import Footer from "./Footer";
 import HomeGalleryCard from "./HomeGalleryCard";
-import AboutInnovationCard from "./HomeInnovationCard";
+
 import HomeMissionCard from "./HomeMissionCard";
 import HomeOurProjectCard from "./HomeOurProjectCard";
-import HomePartnerCard from "./HomePartnerCard";
+
 import HomeSectionCard from "./HomeSectionCard";
 import HomeSolutionsCard from "./HomeSolutionsCard";
-import HomeTeamCard from "./HomeTeamCard";
+
 import HomeTestimonia from "./HomeTestimonia";
 
 const AboutSections = () => {
@@ -23,16 +23,15 @@ const AboutSections = () => {
           backgroundPosition: "center",
         }}
       >
-        <div className="bg-secondary/95 md:h-screen md:w-screen flex flex-col items-center justify-center py-20 px-5">
+        <div className="bg-secondary/85 md:h-screen md:w-screen flex flex-col items-center justify-center py-0 px-5">
           <div className="flex items-center gap-3">
             <p className="border-t-2 border-primary px-5 "></p>
             <h5 className="font-exo text-[1rem] text-primary font-bold">
-              Directional Indicator Of Purely Oil & Gas Industry
+              OYO N PE O
             </h5>
           </div>
           <h1 className="text-[1.8rem] md:text-[2.75rem] font-extrabold text-center text-pure md:w-[70%] font-exo">
-            Conventional Oil & Gas Projects With Efficient & Sustainable
-            Industry
+            INNOVATION FOR GREATER TOMORROW
           </h1>
           <div className="grid md:flex justify-between gap-30 md:gap-10 my-10 ">
             {homeSectionData.map((item) => (
@@ -47,7 +46,7 @@ const AboutSections = () => {
           </div>
         </div>
       </section>
-      <section className="p-5 lg:p-20 ">
+      {/* <section className="p-5 lg:p-20 ">
         <div className="grid grid-cols-1 lg:grid-cols-2 items-center w-full gap-20">
           <div className="flex items-center justify-center gap-10 w-full">
             <motion.img
@@ -71,19 +70,19 @@ const AboutSections = () => {
             <div className="flex items-center">
               <p className="border-t-2 border-primary px-5 "></p>
               <h5 className="font-exo text-[1rem] text-primary font-bold">
-                The Industry Leaders In Oil & Gas Production
+                Innovating Oyo for greater tomorrow.
               </h5>
             </div>
             <div>
               <h1 className="text-[1.8rem] md:text-[2.75rem] font-extrabold text-start text-pure  font-exo">
-                Join The New Innovation With Technically Workforce
+                Oyo State Connected Schools App (7 Points)
               </h1>
               <p className="text-start text-[1rem]">
-                Major Deals is a leading Nigerian energy company in oil and gas,
-                delivering sustainable solutions through innovation and
-                technology. We prioritize performance, reliability, and
-                environmental responsibility, with a culture focused on
-                excellence and client success.
+                The Oyo State Connected Schools App enhances education through
+                real-time communication, attendance tracking, performance
+                monitoring, access to resources, event notifications, and a
+                user-friendly interface that promotes collaboration among
+                students, parents, and educators.
               </p>
               <div>
                 <AboutInnovationCard />
@@ -91,7 +90,7 @@ const AboutSections = () => {
             </div>
           </motion.div>
         </div>
-      </section>
+      </section> */}
       <section className="py-10 grid grid-cols-1 lg:grid-cols-4 lg:grid-row-4 gap-20 lg:gap-0  items-center justify-center w-full">
         <HomeMissionCard />
       </section>
@@ -102,11 +101,11 @@ const AboutSections = () => {
               <div className="flex items-center">
                 <p className="border-t-2 border-primary px-5 "></p>
                 <h5 className="font-exo text-[1rem] text-primary font-bold">
-                  Production Of Oil & Gas By Major Deals
+                  Innovating Oyo for greater tomorrow.
                 </h5>
               </div>
               <h1 className="text-[1.8rem] md:text-[2.75rem] font-extrabold text-start text-pure  font-exo">
-                Know Our Solutions Efficient & Sustainable
+                Oyo State Connected Schools App (7 Points)
               </h1>
             </div>
             <div className="hidden lg:flex h-40 border-l-3 border-primary "></div>
@@ -114,11 +113,11 @@ const AboutSections = () => {
 
           <div className="lg:w-1/2">
             <p className="text-start text-[1rem]">
-              Working safely ensures Major Deal's long-term viability, allowing
-              it to continue providing community support, outstanding employment
-              opportunities, significant stakeholder value, and reliable and
-              inexpensive transportation fuels that enable modern life in the
-              safest manner possible.
+              The Oyo State Connected Schools App enhances education through
+              real-time communication, attendance tracking, performance
+              monitoring, access to resources, event notifications, and a
+              user-friendly interface that promotes collaboration among
+              students, parents, and educators.
             </p>
           </div>
         </div>
@@ -128,26 +127,18 @@ const AboutSections = () => {
       </section>
       <section className="flex flex-col items-center justify-center bg-slate-200  w-full py-10">
         <div className="flex flex-col items-center justify-center w-full my-5">
-          <div className="flex items-center gap-3">
-            <p className="border-t-2 border-primary px-5 "></p>
-            <h5 className="font-exo text-[1rem] text-primary font-bold">
-              The Case Studies Of Major Deals
-            </h5>
-          </div>
           <h1 className="text-[1.8rem] md:text-[2.75rem] font-extrabold text-center text-pure md:w-[70%] font-exo">
-            Recent Factory Projects
+            Full Autonomy for local Government.
           </h1>
           <p className="text-center text-[1rem] lg:w-1/2">
-            Right now Major Deal running some project that are very critical to
-            handle but Major Deal doing it for the benefit of people around the
-            world.
+            Delivering Democracy's dividends directly to the Grassroot.
           </p>
         </div>
         <div className="lg:flex gap ">
           <HomeOurProjectCard />
         </div>
       </section>
-      <section className="flex flex-col items-center justify-center w-full py-10">
+      {/* <section className="flex flex-col items-center justify-center w-full py-10">
         <div className="flex flex-col items-center justify-center w-full">
           <div className="flex items-center gap-3">
             <p className="border-t-2 border-primary px-5 "></p>
@@ -167,7 +158,7 @@ const AboutSections = () => {
         <div className="">
           <HomeTeamCard />
         </div>
-      </section>
+      </section> */}
       <motion.section className="px-5 lg:px-20">
         <div className="grid grid-cols-1 lg:grid-cols-2 items-center w-full gap-10">
           <motion.div
@@ -180,83 +171,86 @@ const AboutSections = () => {
             <div className="flex items-center">
               <p className="border-t-2 border-primary px-5 "></p>
               <h5 className="font-exo text-[1rem] text-primary font-bold">
-                Major Deals Industry At Its Peak
+                Oyo N Pe O
               </h5>
             </div>
             <div>
               <h1 className="text-[1.8rem] md:text-[2.75rem] font-extrabold text-start text-pure  font-exo">
-                Know our solutions efficient and sustainable
+                Innovating Oyo for a greater tomorrow
               </h1>
               <p className="text-start text-[1rem]">
-                Working safely ensures Major Deals's long-term viability,
-                allowing it to continue providing community support, outstanding
-                employment opportunities, significant stakeholder value, and
-                reliable and inexpensive transportation fuels that enable modern
-                life in the safest manner possible.
+                Innovation is key to Oyo’s growth, driving better governance,
+                improved services, and greater opportunities for all. By
+                embracing technology and investing in education, healthcare, and
+                infrastructure, the state can enhance efficiency and
+                accessibility. Empowering youth and supporting key sectors like
+                agriculture and energy will ensure sustainable development,
+                creating a more inclusive, resilient, and prosperous future for
+                every community.
               </p>
               <div className="flex flex-col  gap-5 lg:my-10 ">
                 <div className="">
                   <div className="flex items-center justify-between py-2   w-full">
                     <div className="flex items-center gap-1 ">
                       <p className="text-[1rem] md:text-[1.125rem] font-semibold font-exo">
-                        Upstream
+                        Reliability
                       </p>
-                      <p className="text-[0.875rem] ">
+                      {/* <p className="text-[0.875rem] ">
                         (Oil & Gas Exploration Business)
-                      </p>
+                      </p> */}
                     </div>
                     <p className="text-[1rem] md:text-[1.125rem]  font-semibold font-exo">
-                      85%
+                      100%
                     </p>
                   </div>
                   <div className="flex items-end">
-                    <div className="h-1 bg-red-700 w-[85%] relative">
-                      <div className="absolute right-0 -top-2 h-2 w-1 bg-red-700"></div>
+                    <div className="h-1 bg-primary w-[100%] relative">
+                      <div className="absolute right-0 -top-2 h-2 w-1 bg-primary"></div>
                     </div>
 
-                    <div className="h-1 w-[15%] bg-primary/20"></div>
+                    <div className="h-1 w-[0%] bg-primary/20"></div>
                   </div>
                 </div>
                 <div className="">
                   <div className="flex items-center justify-between py-2  w-full">
                     <div className="flex items-center gap-1 ">
                       <p className="text-[1rem] md:text-[1.125rem]  font-semibold font-exo">
-                        Midstream
+                        Accountability
                       </p>
                       <p className="text-[0.875rem]">
-                        (Oil & Gas Transportation & Storage)
+                        {/* (Oil & Gas Transportation & Storage) */}
                       </p>
                     </div>
                     <p className="text-[1rem] md:text-[1.125rem]  font-semibold font-exo">
-                      92%
+                      100%
                     </p>
                   </div>
                   <div className="flex items-end">
-                    <div className="h-1 bg-red-700 w-[100%] relative">
+                    <div className="h-1 bg-primary w-[100%] relative">
                       <div className="absolute right-0 -top-2 h-2 w-1 bg-primary"></div>
                     </div>
 
-                    <div className="h-1 w-[8%] bg-primary/20"></div>
+                    <div className="h-1 w-[0%] bg-primary/20"></div>
                   </div>
                 </div>
                 <div className="">
                   <div className="flex items-center justify-between py-2 w-full">
                     <div className="flex items-center gap-1 ">
                       <p className="text-[1rem] md:text-[1.125rem]  font-semibold font-exo">
-                        Downstream
+                        Transparency
                       </p>
-                      <p className="text-[0.875rem]">(Oil & Gas Marketing)</p>
+                      {/* <p className="text-[0.875rem]">(Oil & Gas Marketing)</p> */}
                     </div>
                     <p className="text-[1rem] md:text-[1.125rem] font-semibold font-exo">
-                      76%
+                      100%
                     </p>
                   </div>
                   <div className="flex items-end">
-                    <div className="h-1 bg-red-700 w-[76%] relative">
-                      <div className="absolute right-0 -top-2 h-2 w-1 bg-red-700"></div>
+                    <div className="h-1 bg-primary w-[100%] relative">
+                      <div className="absolute right-0 -top-2 h-2 w-1 bg-primary"></div>
                     </div>
 
-                    <div className="h-1 w-[24%] bg-primary/20"></div>
+                    <div className="h-1 w-[0%] bg-primary/20"></div>
                   </div>
                 </div>
               </div>
@@ -277,7 +271,8 @@ const AboutSections = () => {
       >
         <div className="bg-secondary/80 md:h-screen md:w-screen py-20 px-5">
           <HomeTestimonia />
-          <HomePartnerCard />
+          <div></div>
+          {/* <HomePartnerCard /> */}
         </div>
       </section>
       <footer className="overflow-hidden">

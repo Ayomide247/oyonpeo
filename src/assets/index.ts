@@ -1,11 +1,15 @@
-import banner1 from "./images/banner1.jpg";
-import banner2 from "./images/banner2.jpg";
-import banner3 from "./images/banner3.png";
-import banner4 from "./images/banner4.png";
-import banner5 from "./images/banner5.png";
-import banner6 from "./images/banner6.png";
-import features1 from "./images/features1.jpg";
-import worldmap from "./images/worldmap.png";
+import banner1 from "./images/oyo13.jpeg";
+import banner2 from "./images/oyo3.jpeg";
+import banner3 from "./images/oyo4.jpeg";
+import banner4 from "./images/oyo5.jpeg";
+import banner5 from "./images/oyo6.jpeg";
+import banner6 from "./images/oyo7.jpeg";
+import features1 from "./images/oyo8.jpeg";
+import worldmap from "./images/oyo9.jpeg";
+import oyo from "./images/oyo.jpeg";
+import oyo2 from "./images/oyo2.jpeg";
+import oyo10 from "./images/oyo10.jpeg";
+import oyo12 from "./images/oyo12.jpeg";
 import features3 from "./images/features3.jpg";
 import branding from "./images/branding.png";
 import tanks2 from "./images/tanks2.jpg";
@@ -45,6 +49,10 @@ import eco from "./images/eco.png";
 import support from "./images/support.png";
 
 export {
+  oyo,
+  oyo2,
+  oyo10,
+  oyo12,
   banner1,
   banner2,
   banner3,

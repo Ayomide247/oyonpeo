@@ -2,17 +2,17 @@ import { useState } from "react";
 
 import { Phone, Search } from "lucide-react";
 import { HiMenuAlt3, HiX } from "react-icons/hi";
-import Logo from "../assets/logo/majorDealsLogo.png";
+import Logo from "../assets/logo/oyo.png";
 
 const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <div className="fixed top-0 left-0 w-full z-30 transition duration-300 text-primary text-pure bg-white  ">
+    <div className="fixed top-0 left-0 w-full z-30 transition duration-300  bg-white/10 ">
       <div className="flex items-center justify-between px-5 py-5 lg:px-20 font-rubik lg:gap-20 w-full ">
         <div className="flex items-center">
           <a href="/">
-            <img src={Logo} alt="Logo" className="w-[200px] lg:w-[450px]" />
+            <img src={Logo} alt="Logo" className="w-[80px] lg:w-[150px]" />
           </a>
         </div>
 
@@ -36,7 +36,7 @@ const Navbar = () => {
               : "hidden"
           }`}
         >
-          <div className="flex flex-col gap-5 text-center lg:flex-row lg:items-center justify-center lg:ml-30 lg:gap-10 lg:text-left  font-semibold">
+          {/* <div className="flex flex-col gap-5 text-center lg:flex-row lg:items-center justify-center lg:ml-30 lg:gap-10 lg:text-left  font-semibold">
             <a
               href="/"
               className="transition-colors duration-700 ease-linear cursor-pointer  hover:underline hover:duration-500 hover:text-primary "
@@ -67,7 +67,7 @@ const Navbar = () => {
             >
               CONTACTS
             </a>
-          </div>
+          </div> */}
         </div>
 
         <div className="hidden lg:flex items-center gap-5 font-bold cursor-pointer w-1/2">

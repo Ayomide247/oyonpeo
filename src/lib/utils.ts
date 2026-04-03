@@ -4,12 +4,12 @@ import {
   Eye,
   Fan,
   Flag,
-  Flame,
-  Fuel,
   Handshake,
   Target,
   TrendingUp,
   Users,
+  Network,
+  Computer,
 } from "lucide-react";
 import { twMerge } from "tailwind-merge";
 
@@ -17,19 +17,12 @@ import {
   automate,
   banner1,
   banner2,
+  banner3,
   banner4,
   banner5,
   banner6,
-  branding,
+  worldmap,
   ceo,
-  drum,
-  features1,
-  landingPage,
-  majorDeal1,
-  majorDeal2,
-  majorDeal3,
-  majorDeal4,
-  man,
   meter,
   partner1,
   partner2,
@@ -38,9 +31,7 @@ import {
   partner5,
   petroleum,
   power,
-  rig,
   ship,
-  tanks,
   team1,
   team2,
   team3,
@@ -48,7 +39,10 @@ import {
   testimonia,
   thermometer,
   woman1,
-  woman2
+  woman2,
+  oyo,
+  oyo2,
+  oyo10,
 } from "@/assets";
 
 export function cn(...inputs: ClassValue[]) {
@@ -66,39 +60,46 @@ type CardData = {
 const titlesData = [
   {
     id: 1,
-    title: "Sustainability Focused",
+    title: "Oriyomi Hamzat, Agidigbo",
     subtitle:
-      "Major Deals leads the energy sector with a deep commitment to sustainability—delivering solutions that power progress while protecting the planet. We invest in cleaner technologies and responsible practices that shape a greener future for generations to come.",
+      "Oriyomi Hamzat, Agidigbo is contesting for OYO Gov. and has a movement OYO N Pe O (OYO IS CALLING YOU)",
     bg: banner1,
   },
   {
     id: 2,
-    title: "Integrity & Reliability",
+    title: "People centered leader",
     subtitle:
-      "Rooted in trust and transparency, Major Deals provides dependable energy solutions across Nigeria and beyond. Our operations are guided by integrity, ensuring safe, reliable service that industries and communities can count on.",
-    bg: banner2,
+      "Oriyomi Hamzat, Agidigbo is a people-centered leader who prioritizes the needs and aspirations of the citizens of Oyo State. He is committed to fostering inclusive development, ensuring that the voices of all communities are heard and represented in his governance approach.",
+    bg: banner4,
   },
   {
     id: 3,
-    title: "Smart Solutions. Real Impact.",
+    title: "Parent / Guardian Monitoring App.",
     subtitle:
-      "Major Deals thrives on innovation—transforming energy challenges into growth opportunities through cutting-edge technology and smart engineering. We build future-ready solutions that drive progress and redefine what’s possible.",
-    bg: banner6,
+      "Oriyomi Hamzat, Agidigbo is dedicated to leveraging technology for the betterment of Oyo State. He has introduced a Parent/Guardian Monitoring App that empowers parents and guardians to actively participate in their children's education and well-being, fostering a stronger connection between families and schools.",
+    bg: worldmap,
   },
   {
     id: 4,
-    title: "Community Centric",
+    title: "Full autonomy, Local Government",
     subtitle:
-      "We don’t just power industries—we empower people. Major Deals invests in energy solutions that uplift local communities, drive economic development, and create lasting impact beyond the oil and gas sector.",
-    bg: banner5,
+      "Power truly must be passed to the people. And it is my mandate, come 2027, to ensure full local government autonomy and intelligent delivery of democratic dividends.",
+    bg: banner3,
+  },
+  {
+    id: 5,
+    title: "Solving Systemic Problems",
+    subtitle:
+      "Oriyomi Hamzat, Agidigbo is committed to solving systemic problems in Oyo State through innovative and sustainable solutions. He aims to address issues such as infrastructure development, healthcare, education, and economic growth by implementing effective policies and fostering collaboration among stakeholders.",
+    bg: banner2,
   },
 ];
 export { titlesData };
 
 const homeSectionData = [
-  { id: 1, title: "Petroleum Industry", bg: tanks, Icon: Fuel },
-  { id: 3, title: "Natural Gas", bg: rig, Icon: Flame },
-  { id: 2, title: "Civil Engineering", bg: features1, Icon: Fan },
+  { id: 1, title: "Digital Inclusivity", bg: oyo, Icon: Network },
+  { id: 3, title: "Vatual Learning", bg: oyo10, Icon: Computer },
+  { id: 2, title: "Sport & Youth", bg: oyo2, Icon: Fan },
 ];
 
 export { homeSectionData };
@@ -106,30 +107,51 @@ export { homeSectionData };
 export const HomeInnovationData: CardData[] = [
   {
     id: 1,
-    title: "Collaborative",
+    title: "Student Digital Registration",
     subtitle:
-      "Rooted in trust and transparency, Major Deals provides dependable energy solutions across Nigeria and beyond. Our operations are guided by integrity, ensuring safe, reliable service that industries and communities can count on.",
+      "Unique student ID, full biodata, school, class, and parent/guardian details. This system ensures accurate record-keeping, enhances communication between schools and parents, and promotes transparency in the education sector.",
     Icon: Users,
   },
   {
     id: 2,
-    title: "Efficient",
+    title: "Parent / Guardian Monitoring",
     subtitle:
-      "At Major Deals, efficiency drives everything we do. We optimize resources, streamline operations, and prioritize impact—delivering measurable results for our employees and communities. Our commitment ensures sustainable performance, continuous improvement, and maximum value across every touchpoint of our energy solutions.",
+      "Parents can view attendance, results, teacher comments, and school notifications. This feature fosters parental involvement in their children's education, promotes accountability, and strengthens the partnership between schools and families.",
     Icon: Bolt,
   },
   {
     id: 3,
-    title: "Progressive",
+    title: "Student Attendance System",
     subtitle:
-      "At Major Deals, progress is fueled by innovation. We foster a forward-thinking culture that embraces new ideas, technologies, and strategies—ensuring we remain competitive and influential in the global energy market while driving meaningful change for the future of our industry.",
+      "Daily attendance recorded by teachers with instant absence alerts to parents. This system promotes regular attendance, enhances student safety, and allows parents to stay informed about their children's school attendance patterns.",
     Icon: TrendingUp,
   },
   {
     id: 4,
-    title: "Respectful",
+    title: "Teacher Attendance Tracking",
     subtitle:
-      "At Major Deals, we uphold a culture rooted in inclusion, mutual respect, and integrity. Our team operates with the highest ethical and professional standards, fostering trust, collaboration, and a workplace where every voice is valued and dignity is a shared priority.",
+      "Teachers clock in/out with attendance reports visible to school administrators and government. This system ensures accountability, promotes punctuality among teachers, and allows for efficient management of human resources in the education sector.",
+    Icon: Handshake,
+  },
+  {
+    id: 5,
+    title: "Teacher Attendance Tracking",
+    subtitle:
+      "Teachers clock in/out with attendance reports visible to school administrators and government. This system ensures accountability, promotes punctuality among teachers, and allows for efficient management of human resources in the education sector.",
+    Icon: Handshake,
+  },
+  {
+    id: 6,
+    title: "Teacher Attendance Tracking",
+    subtitle:
+      "Teachers clock in/out with attendance reports visible to school administrators and government. This system ensures accountability, promotes punctuality among teachers, and allows for efficient management of human resources in the education sector.",
+    Icon: Handshake,
+  },
+  {
+    id: 4,
+    title: "Teacher Attendance Tracking",
+    subtitle:
+      "Teachers clock in/out with attendance reports visible to school administrators and government. This system ensures accountability, promotes punctuality among teachers, and allows for efficient management of human resources in the education sector.",
     Icon: Handshake,
   },
 ];
@@ -137,30 +159,30 @@ export const HomeInnovationData: CardData[] = [
 export const homeMisionData: CardData[] = [
   {
     id: 1,
-    title: "OUR VISION",
+    title: "Health & Welfare",
     subtitle:
-      " To be the leading provider of innovative and sustainable energy solutions, driving progress and prosperity for our clients and communities.",
+      "We improve community health and well-being through quality healthcare, wellness initiatives, and supportive social programs.",
     Icon: Eye,
   },
   {
     id: 2,
-    title: "OUR VALUES",
+    title: "Education & Skills",
     subtitle:
-      "Every day, we strive to operate in a safe, stable, and trustworthy manner while providing long-term value to our shareholders.",
+      "We empower individuals through accessible education and skills training, fostering lifelong learning and economic opportunity.",
     Icon: Handshake,
   },
   {
     id: 3,
-    title: "OUR MISSION",
+    title: "Infrastructure",
     subtitle:
-      "We're committed to creating goods that people use every day, as well as being the safest and most dependable company in our business.",
+      "We build and maintain essential infrastructure to support economic growth, enhance connectivity, and improve quality of life.",
     Icon: Target,
   },
   {
     id: 4,
-    title: "OUR GOALS",
+    title: "Agriculture",
     subtitle:
-      "Major Deals goal is to meet the world's demand for reliable and sustainable energy via innovation, ingenuity and exceptional execution.",
+      "We promote sustainable agriculture practices, support farmers, and enhance food security through innovation and resource management.",
     Icon: Flag,
   },
 ];
@@ -168,49 +190,57 @@ export const homeMisionData: CardData[] = [
 export const homeSolutionsData: CardData[] = [
   {
     id: 1,
-    title: "Oil Storage",
+    title: "Student Digital Registration",
     subtitle:
-      "Oil will continue to dominate the energy mix, delivering around 55 percent of the world's energy......",
+      "Unique student ID, full biodata, school, class, and parent/guardian details.",
     bg: thermometer,
     Icon: Handshake,
   },
   {
     id: 2,
-    title: "Natural Gas",
+    title: "Parent / Guardian Monitoring",
     subtitle:
-      "To fulfill increased demand until 2040, all of the world's energy sources will be required....",
+      "Parents can view attendance, results, teacher comments, and school notifications",
     bg: meter,
     Icon: Handshake,
   },
   {
     id: 3,
-    title: "Manufacturing Plants",
+    title: "Student Attendance System",
     subtitle:
-      "Our factory construction projects are planned with production facilities in mind, so that we can .....",
+      "Daily attendance recorded by teachers with instant absence alerts to parents.",
     bg: ship,
     Icon: Handshake,
   },
   {
     id: 4,
-    title: "Power and Energy",
+    title: "Teacher Attendance Tracking",
     subtitle:
-      "Major Deals is a major counselor to firms in the energy, power, and infrastructure industries, with...",
+      "Teachers clock in/out with attendance reports visible to school administrators and government.",
     bg: power,
     Icon: Handshake,
   },
   {
     id: 5,
-    title: "Automation Industry",
+    title: "Result & Academic Records",
     subtitle:
-      "Automation World is a conference dedicated to all aspects of industrial automation industry....",
+      "Continuous assessment, exam results, and downloadable term report cards.",
     bg: automate,
     Icon: Handshake,
   },
   {
     id: 6,
-    title: "Petroleum Industry",
+    title: "School Communication & Feedback",
     subtitle:
-      "While meeting global demand for affordable, reliable, and cleaner energy, the natural gas and....",
+      "Announcements, notifications, and feedback channel between schools, parents, and government",
+    bg: petroleum,
+    Icon: Handshake,
+  },
+  {
+    id: 7,
+    title: "Government Monitoring Dashboard",
+    subtitle:
+      "Oyo State Government can monitor school attendance, teacher presence, and overall school performance.",
     bg: petroleum,
     Icon: Handshake,
   },
@@ -219,25 +249,26 @@ export const homeSolutionsData: CardData[] = [
 export const homeOurProjectsData: CardData[] = [
   {
     id: 1,
-    title: "Whearhouse Support",
-    subtitle: "Major Deals now giving the whearhouse support around the world",
-    bg: tanks,
+    title: "Fast Access",
+    subtitle:
+      "Autonomy in local government is key to delivering real impact to the people. While resources often remain concentrated at higher levels, true development happens at the grassroots. Local councils are the closest to the people and serve as the most effective channel for reaching communities directly.",
+    bg: oyo,
     Icon: Handshake,
   },
   {
     id: 2,
-    title: "Chemical Handling",
+    title: "Chemical Se",
     subtitle:
-      "We are running a projects that handles chemical safely and securely.",
-    bg: drum,
+      "We are committed to full local government autonomy, empowering councils to deliver efficiently. Our focus is grassroots development—enhancing infrastructure, healthcare, education, power, and essential services—supported by real-time monitoring to ensure accessibility, reliability, and impact across all communities.",
+    bg: banner1,
     Icon: Handshake,
   },
   {
     id: 3,
     title: "Industrial Economy",
     subtitle:
-      "We are living the connection economy and enter the industrial economy",
-    bg: branding,
+      "No community will be left behind. Every local government, whether in Tede, Ibarapa, Otu, or Ogbomoso, will experience equal attention, fairness, and measurable progress. Through transparency, accountability, and collaboration, we will ensure that the true dividends of democracy reach every citizen.",
+    bg: worldmap,
     Icon: Handshake,
   },
 ];
@@ -276,23 +307,15 @@ export const homeTeamData: CardData[] = [
 const homeGalleryData = [
   {
     id: 1,
-    bg: landingPage,
+    bg: banner1,
   },
   {
     id: 2,
-    bg: majorDeal1,
+    bg: banner3,
   },
   {
     id: 3,
-    bg: majorDeal2,
-  },
-  {
-    id: 4,
-    bg: majorDeal3,
-  },
-  {
-    id: 5,
-    bg: majorDeal4,
+    bg: banner4,
   },
   {
     id: 6,
@@ -312,42 +335,30 @@ export { homeGalleryData };
 export const homeTestimoniaData: CardData[] = [
   {
     id: 1,
-    title: "Kim",
-    subtitle:
-      "Major Deals consistently delivers. Their attention to safety and detail makes them our most reliable energy partner.",
+    title: "Fast Access",
+    subtitle: "Lightning Speed updates and seamless performance. ",
     bg: ceo,
     Icon: Handshake,
   },
   {
     id: 2,
-    title: " Mary",
-    subtitle:
-      "From start to finish, their professionalism stood out. We trust Major Deals for every major project.",
+    title: " Easy to Use",
+    subtitle: "Designed for everyone, simple and intuitive navigation",
     bg: woman1,
     Icon: Handshake,
   },
   {
     id: 3,
-    title: "Grace",
-    subtitle:
-      "Innovative, efficient, and environmentally conscious—exactly what the energy sector needs today.",
+    title: "Secure",
+    subtitle: "Your privacy and data are always protected",
     bg: testimonia,
     Icon: Handshake,
   },
   {
     id: 4,
-    title: "Stella",
-    subtitle:
-      "They didn’t just meet our expectations; they exceeded them with outstanding service and results.",
+    title: "Real-Time Updates",
+    subtitle: "Stay informed with live information from Oyo state.",
     bg: woman2,
-    Icon: Handshake,
-  },
-  {
-    id: 5,
-    title: "Robert",
-    subtitle:
-      "Working with Major Deals felt like a true partnership. Their team is knowledgeable and proactive.",
-    bg: man,
     Icon: Handshake,
   },
 ];
